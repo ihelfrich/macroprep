@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T16:51:55+00:00",
+  "generated_at": "2026-11-28T15:43:05+00:00",
   "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
   "n_series": 26,
   "series": [
@@ -69,9 +69,9 @@
       "description": "Market-implied 5y inflation expectations",
       "file": "T5YIE.json",
       "status": "ok",
-      "n_observations": 5979,
+      "n_observations": 5980,
       "start": "2003-01-02",
-      "end": "2026-11-25"
+      "end": "2026-11-27"
     },
     {
       "id": "UNRATE",
@@ -153,9 +153,9 @@
       "description": "Credit risk premium",
       "file": "BAMLH0A0HYM2.json",
       "status": "ok",
-      "n_observations": 785,
-      "start": "2023-11-27",
-      "end": "2026-11-24"
+      "n_observations": 786,
+      "start": "2023-11-28",
+      "end": "2026-11-26"
     },
     {
       "id": "GDPC1",
@@ -223,9 +223,9 @@
       "description": "Overnight policy rate",
       "file": "DFF.json",
       "status": "ok",
-      "n_observations": 9459,
+      "n_observations": 9461,
       "start": "2001-01-01",
-      "end": "2026-11-24"
+      "end": "2026-11-26"
     },
     {
       "id": "FEDFUNDS",
@@ -251,9 +251,9 @@
       "description": "Benchmark long rate",
       "file": "DGS10.json",
       "status": "ok",
-      "n_observations": 6476,
+      "n_observations": 6477,
       "start": "2001-01-02",
-      "end": "2026-11-24"
+      "end": "2026-11-25"
     },
     {
       "id": "DGS2",
@@ -265,9 +265,9 @@
       "description": "Short-end policy-sensitive yield",
       "file": "DGS2.json",
       "status": "ok",
-      "n_observations": 6476,
+      "n_observations": 6477,
       "start": "2001-01-02",
-      "end": "2026-11-24"
+      "end": "2026-11-25"
     },
     {
       "id": "T10Y2Y",
@@ -279,9 +279,9 @@
       "description": "Term spread / classic recession indicator",
       "file": "T10Y2Y.json",
       "status": "ok",
-      "n_observations": 6477,
+      "n_observations": 6478,
       "start": "2001-01-02",
-      "end": "2026-11-25"
+      "end": "2026-11-27"
     },
     {
       "id": "MORTGAGE30US",
