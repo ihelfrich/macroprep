@@ -2,6 +2,38 @@
   {
     "source": "ECB — Press releases",
     "category": "monetary_policy_eu",
+    "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+    "date": "2026-11-30T14:30:00+00:00",
+    "summary": ""
+  },
+  {
+    "source": "EIA — Today in Energy",
+    "category": "energy",
+    "title": "California is a large and changing fuel market",
+    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
+    "date": "2026-11-30T14:00:00+00:00",
+    "summary": "California is the anchor of the transportation fuels market for the West Coast of the United States—also known as Petroleum Administration for Defense District 5 (PADD 5). Our recently released study on West Coast Transportation Fuel Markets examines the market transformations ongoing in PADD 5 and California's large role within the market."
+  },
+  {
+    "source": "ECB — Press releases",
+    "category": "monetary_policy_eu",
+    "title": "Piero Cipollone: Interview with The Asian Banker",
+    "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+    "date": "2026-11-30T10:00:00+00:00",
+    "summary": ""
+  },
+  {
+    "source": "Bank of England — News",
+    "category": "monetary_policy_uk",
+    "title": "Bank of England statement: Bank Sepah International Plc",
+    "link": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
+    "date": "2026-11-30T09:30:00+00:00",
+    "summary": "Statement from the Bank of England on Bank Sepah International Plc"
+  },
+  {
+    "source": "ECB — Press releases",
+    "category": "monetary_policy_eu",
     "title": "Boris Vujčić: Interview with Kurier",
     "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
     "date": "2026-11-28T08:00:00+00:00",
@@ -44,7 +76,7 @@
     "category": "monetary_policy_uk",
     "title": "Statistical Notice 2026/09 - Update to the classification of accounts guide",
     "link": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09",
-    "date": "2026-11-26T12:33:57+00:00",
+    "date": "2026-11-26T12:49:47+00:00",
     "summary": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder"
   },
   {
@@ -376,28 +408,12 @@
     "summary": "Speech At the Productivity and Jobs Task Force Conference, hosted by the Federal Reserve Board and the Federal Reserve Bank of San Francisco, San Francisco, California"
   },
   {
-    "source": "ECB — Press releases",
-    "category": "monetary_policy_eu",
-    "title": "Frank Elderson: Smart supervision for small banks",
-    "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261116_1~11dd7f62af.en.html",
-    "date": "2026-11-16T13:00:00+00:00",
-    "summary": ""
-  },
-  {
     "source": "Federal Reserve — Speeches",
     "category": "speeches",
     "title": "Barr, Some Potential Financial Stability Implications of Artificial Intelligence",
     "link": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
     "date": "2026-11-16T10:00:00+00:00",
     "summary": "Speech At the Seventh Annual Association for Computing Machinery International Conference on Artificial Intelligence in Finance, Milan, Italy"
-  },
-  {
-    "source": "ECB — Press releases",
-    "category": "monetary_policy_eu",
-    "title": "Boris Vujčić: Risks and resilience in the euro area financial system",
-    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261116~db374b56ab.en.html",
-    "date": "2026-11-16T08:30:00+00:00",
-    "summary": ""
   },
   {
     "source": "Federal Reserve — Speeches",
@@ -782,21 +798,5 @@
     "link": "https://www.bankofengland.co.uk/news/2026/october/cmorg-holds-sector-wide-cloud-outage-simulation-exercise",
     "date": "2026-10-09T09:00:00+00:00",
     "summary": "The Cross-Market Operational Resilience Group (CMORG) yesterday (8 October 2026) completed its biennial simulation exercise, known as SIMEX26, focused this year on a global cloud services disruption."
-  },
-  {
-    "source": "Federal Reserve — All press releases",
-    "category": "monetary_policy_us",
-    "title": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity related to money laundering",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm",
-    "date": "2026-10-08T20:30:00+00:00",
-    "summary": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity related to money laundering"
-  },
-  {
-    "source": "Federal Reserve — Speeches",
-    "category": "speeches",
-    "title": "Waller, The Signaling Value of the Summary of Economic Projections",
-    "link": "https://www.federalreserve.gov/newsevents/speech/waller20261008a.htm",
-    "date": "2026-10-08T08:30:00+00:00",
-    "summary": "Speech At the Istanbul Economic Forum, Central Bank of the Republic of T&uuml;rkiye, Istanbul, T&uuml;rkiye"
   }
 ]
