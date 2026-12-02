@@ -1,5 +1,37 @@
 [
   {
+    "source": "Federal Reserve — All press releases",
+    "category": "monetary_policy_us",
+    "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+    "date": "2026-12-01T21:00:00+00:00",
+    "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s instant payments infrastructure"
+  },
+  {
+    "source": "EIA — Today in Energy",
+    "category": "energy",
+    "title": "Hawaii imports fuel to supplement its lone oil refinery",
+    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+    "date": "2026-12-01T14:00:00+00:00",
+    "summary": "Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to import crude oil and transportation fuels, particularly jet fuel. Marine movements aren't just critical for supplying the state—they also move transportation fuels between islands."
+  },
+  {
+    "source": "Bank of England — News",
+    "category": "monetary_policy_uk",
+    "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
+    "link": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
+    "date": "2026-12-01T13:17:16+00:00",
+    "summary": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder"
+  },
+  {
+    "source": "ECB — Press releases",
+    "category": "monetary_policy_eu",
+    "title": "Piero Cipollone: Interview with The Banker",
+    "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+    "date": "2026-12-01T08:00:00+00:00",
+    "summary": ""
+  },
+  {
     "source": "ECB — Press releases",
     "category": "monetary_policy_eu",
     "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
@@ -98,18 +130,18 @@
   {
     "source": "Federal Reserve — All press releases",
     "category": "monetary_policy_us",
-    "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-    "date": "2026-11-25T20:00:00+00:00",
-    "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions"
-  },
-  {
-    "source": "Federal Reserve — All press releases",
-    "category": "monetary_policy_us",
     "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
     "date": "2026-11-25T20:00:00+00:00",
     "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans"
+  },
+  {
+    "source": "Federal Reserve — All press releases",
+    "category": "monetary_policy_us",
+    "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+    "date": "2026-11-25T20:00:00+00:00",
+    "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions"
   },
   {
     "source": "ECB — Press releases",
@@ -376,14 +408,6 @@
     "summary": ""
   },
   {
-    "source": "ECB — Press releases",
-    "category": "monetary_policy_eu",
-    "title": "Philip R. Lane: The practice and science of monetary policy communication: the ECB experience",
-    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261117~7f5d3b1a0e.en.pdf",
-    "date": "2026-11-17T18:30:00+00:00",
-    "summary": ""
-  },
-  {
     "source": "Federal Reserve — Speeches",
     "category": "speeches",
     "title": "Waller, Considerations at the Intersection of Payments and Tokenized Markets",
@@ -592,14 +616,6 @@
     "summary": "Credit unions could benefit from several ideas put forward today by the Prudential Regulation Authority and Financial Conduct Authority aimed at helping the sector grow, innovate and meet the changing needs of their members."
   },
   {
-    "source": "EIA — Today in Energy",
-    "category": "energy",
-    "title": "The share of solar generation with co-located battery storage is increasing",
-    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68384",
-    "date": "2026-10-30T14:00:00+00:00",
-    "summary": "Utility-scale solar developers are increasingly co-locating battery storage with new solar photovoltaic capacity. As of September 2026, over 16% of new utility-scale solar capacity added this year is co-located with operable battery storage, compared with 2% in 2017, according to data reported to EIA by operators."
-  },
-  {
     "source": "Federal Reserve — All press releases",
     "category": "monetary_policy_us",
     "title": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
@@ -614,14 +630,6 @@
     "link": "https://www.bankofengland.co.uk/minutes/2026/september/court-minutes-17-september-2026",
     "date": "2026-10-29T14:00:00+00:00",
     "summary": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has five executive members from the Bank and up to nine non-executive members."
-  },
-  {
-    "source": "EIA — Today in Energy",
-    "category": "energy",
-    "title": "LNG imports make up increasing share of Colombia's natural gas supply",
-    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68364",
-    "date": "2026-10-29T14:00:00+00:00",
-    "summary": "Colombia is importing more liquefied natural gas (LNG) as domestic production continues to fall. A potential drought this fall and winter could limit the availability of hydroelectric generation and boost the country's demand for natural gas power generation. Colombia's government has declared a national disaster in anticipation of a drought resulting from an expected strong El Niño."
   },
   {
     "source": "BEA — News releases",
@@ -680,22 +688,6 @@
     "summary": "The Securities Lending Committee is a forum for market participants and authorities to discuss the UK securities lending market."
   },
   {
-    "source": "EIA — Today in Energy",
-    "category": "energy",
-    "title": "U.S. refineries have been running at very high rates in 2026",
-    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68344",
-    "date": "2026-10-22T14:00:00+00:00",
-    "summary": "The U.S. refinery fleet has run at higher-than-normal rates this year, with refinery utilization averaging more than 95% of capacity between May and September, the highest for those months since 1998. Tight global product supplies this year have boosted margins for petroleum products, particularly for diesel, incentivizing the increased run rates."
-  },
-  {
-    "source": "EIA — Today in Energy",
-    "category": "energy",
-    "title": "Hybrid sales rise while battery electric sales remain lower after tax credit expiration",
-    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68325",
-    "date": "2026-10-19T14:00:00+00:00",
-    "summary": "In the third quarter of 2026 (3Q26), 23% of new light-duty vehicles sold in the United States were hybrid electric, battery electric, or plug-in hybrid electric vehicles, down slightly from 24% in 3Q25. Between 3Q25 and 3Q26, hybrid electric vehicles continued to gain market share, reaching 16% of light-duty vehicle sales. Growth of hybrid electric vehicle sales has slowed this quarter as the ave…"
-  },
-  {
     "source": "Federal Reserve — All press releases",
     "category": "monetary_policy_us",
     "title": "Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank",
@@ -704,28 +696,12 @@
     "summary": "Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank"
   },
   {
-    "source": "EIA — Today in Energy",
-    "category": "energy",
-    "title": "U.S. small-scale solar generation has quadrupled in the last decade",
-    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68324",
-    "date": "2026-10-16T14:00:00+00:00",
-    "summary": "We estimate that U.S. generation from small-scale or rooftop solar photovoltaic systems (smaller than 1 megawatt of capacity) has increased from 18,812 gigawatthours (GWh) to 92,979 GWh over the last decade. The four states with the highest generation of small-scale solar in the country-California, Arizona, Texas, and Florida-are in regions with more abundant solar resources. Even though it is in…"
-  },
-  {
     "source": "Bank of England — News",
     "category": "monetary_policy_uk",
     "title": "Banknote imagery advisory group minutes – 15 July 2026",
     "link": "https://www.bankofengland.co.uk/minutes/2026/july/banknote-advisory-minutes-15-july",
     "date": "2026-10-16T11:00:00+00:00",
     "summary": "Meeting held 15 July 2026"
-  },
-  {
-    "source": "EIA — Today in Energy",
-    "category": "energy",
-    "title": "PJM, ERCOT, and SWPP all set peak load records this summer",
-    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68305",
-    "date": "2026-10-15T14:00:00+00:00",
-    "summary": "Three regional transmission organizations (RTOs) set records for peak hourly load this past summer, according to data reported on Form EIA-930 and presented in the Hourly Electric Grid Monitor."
   },
   {
     "source": "Bank of England — News",
@@ -750,14 +726,6 @@
     "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261014a.htm",
     "date": "2026-10-15T02:55:00+00:00",
     "summary": "Speech At the Bangkok Economic Festival, Reinventing Bretton Woods Committee, Bangkok, Thailand"
-  },
-  {
-    "source": "EIA — Today in Energy",
-    "category": "energy",
-    "title": "Monthly wind generation in ISO-NE is about 68% higher than last year",
-    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68304",
-    "date": "2026-10-14T14:00:00+00:00",
-    "summary": "Monthly wind generation in the first nine months of 2026 was an average of 68% higher compared with the same period in 2025 in ISO New England (ISO-NE)."
   },
   {
     "source": "Federal Reserve — All press releases",
@@ -798,5 +766,37 @@
     "link": "https://www.bankofengland.co.uk/news/2026/october/cmorg-holds-sector-wide-cloud-outage-simulation-exercise",
     "date": "2026-10-09T09:00:00+00:00",
     "summary": "The Cross-Market Operational Resilience Group (CMORG) yesterday (8 October 2026) completed its biennial simulation exercise, known as SIMEX26, focused this year on a global cloud services disruption."
+  },
+  {
+    "source": "Federal Reserve — All press releases",
+    "category": "monetary_policy_us",
+    "title": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity related to money laundering",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm",
+    "date": "2026-10-08T20:30:00+00:00",
+    "summary": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity related to money laundering"
+  },
+  {
+    "source": "Federal Reserve — Speeches",
+    "category": "speeches",
+    "title": "Waller, The Signaling Value of the Summary of Economic Projections",
+    "link": "https://www.federalreserve.gov/newsevents/speech/waller20261008a.htm",
+    "date": "2026-10-08T08:30:00+00:00",
+    "summary": "Speech At the Istanbul Economic Forum, Central Bank of the Republic of T&uuml;rkiye, Istanbul, T&uuml;rkiye"
+  },
+  {
+    "source": "Bank of England — News",
+    "category": "monetary_policy_uk",
+    "title": "Bank of England announces the four animals that will feature on our next series of banknotes",
+    "link": "https://www.bankofengland.co.uk/news/2026/october/boe-announces-the-four-animals-that-will-feature-on-next-series-of-banknotes",
+    "date": "2026-10-07T23:01:00+00:00",
+    "summary": "The Atlantic puffin, barn owl, buff-tailed bumblebee and European hedgehog will represent UK wildlife and feature as the central images on our next series of banknotes."
+  },
+  {
+    "source": "Federal Reserve — Monetary policy",
+    "category": "fomc",
+    "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
+    "date": "2026-10-07T18:00:00+00:00",
+    "summary": "Minutes of the Federal Open Market Committee, September 15-16, 2026"
   }
 ]
