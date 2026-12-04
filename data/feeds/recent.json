@@ -2,6 +2,38 @@
   {
     "source": "ECB — Press releases",
     "category": "monetary_policy_eu",
+    "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+    "date": "2026-12-04T13:00:00+00:00",
+    "summary": ""
+  },
+  {
+    "source": "Bank of England — News",
+    "category": "monetary_policy_uk",
+    "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
+    "link": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
+    "date": "2026-12-04T12:00:00+00:00",
+    "summary": "Nathanaël Benjamin has been reappointed to the Financial Policy Committee (FPC), by the Governor, after consultation with the Chancellor."
+  },
+  {
+    "source": "ECB — Press releases",
+    "category": "monetary_policy_eu",
+    "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+    "date": "2026-12-04T08:15:00+00:00",
+    "summary": ""
+  },
+  {
+    "source": "EIA — Today in Energy",
+    "category": "energy",
+    "title": "Natural gas generation set summer record as renewables gained market share",
+    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+    "date": "2026-12-03T14:00:00+00:00",
+    "summary": "U.S. electric power sector generation reached a record high this summer (June–September), in part because record-high temperatures led to increased space cooling demand. Increases in generation from natural gas and renewables met the elevated demand."
+  },
+  {
+    "source": "ECB — Press releases",
+    "category": "monetary_policy_eu",
     "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
     "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
     "date": "2026-12-02T17:30:00+00:00",
@@ -240,14 +272,6 @@
     "summary": "Speech At the ASBA–BCBS–FSI High-Level Meeting for the Americas on Banking Supervision, Bras&iacute;lia, Brazil (via pre-recorded video)"
   },
   {
-    "source": "ECB — Press releases",
-    "category": "monetary_policy_eu",
-    "title": "Card payments edge past cash in shops; euro area consumers want both",
-    "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
-    "date": "2026-11-25T10:00:00+00:00",
-    "summary": ""
-  },
-  {
     "source": "Bank of England — News",
     "category": "monetary_policy_uk",
     "title": "Regulators implement growth-friendly securitisation reforms",
@@ -286,14 +310,6 @@
     "link": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
     "date": "2026-11-24T14:00:00+00:00",
     "summary": "To compare production and consumption across different resources, we convert to a common energy metric, British thermal units (Btu), which typically measures the heat content of the fuels such as petroleum, natural gas, and coal that are burned for energy. For energy sources such as hydropower, wind, solar, and geothermal that aren't combusted to create energy, we apply a constant conversion fact…"
-  },
-  {
-    "source": "ECB — Press releases",
-    "category": "monetary_policy_eu",
-    "title": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
-    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html",
-    "date": "2026-11-24T11:00:00+00:00",
-    "summary": ""
   },
   {
     "source": "Bank of England — News",
@@ -782,21 +798,5 @@
     "link": "https://www.bankofengland.co.uk/news/2026/october/cmorg-holds-sector-wide-cloud-outage-simulation-exercise",
     "date": "2026-10-09T09:00:00+00:00",
     "summary": "The Cross-Market Operational Resilience Group (CMORG) yesterday (8 October 2026) completed its biennial simulation exercise, known as SIMEX26, focused this year on a global cloud services disruption."
-  },
-  {
-    "source": "Federal Reserve — All press releases",
-    "category": "monetary_policy_us",
-    "title": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity related to money laundering",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm",
-    "date": "2026-10-08T20:30:00+00:00",
-    "summary": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity related to money laundering"
-  },
-  {
-    "source": "Federal Reserve — Speeches",
-    "category": "speeches",
-    "title": "Waller, The Signaling Value of the Summary of Economic Projections",
-    "link": "https://www.federalreserve.gov/newsevents/speech/waller20261008a.htm",
-    "date": "2026-10-08T08:30:00+00:00",
-    "summary": "Speech At the Istanbul Economic Forum, Central Bank of the Republic of T&uuml;rkiye, Istanbul, T&uuml;rkiye"
   }
 ]
