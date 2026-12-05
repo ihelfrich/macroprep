@@ -1,5 +1,13 @@
 [
   {
+    "source": "Federal Reserve — All press releases",
+    "category": "monetary_policy_us",
+    "title": "Federal Reserve Board announces approval of application by First Bancorp",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+    "date": "2026-12-04T21:30:00+00:00",
+    "summary": "Federal Reserve Board announces approval of application by First Bancorp"
+  },
+  {
     "source": "ECB — Press releases",
     "category": "monetary_policy_eu",
     "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
@@ -218,18 +226,18 @@
   {
     "source": "Federal Reserve — All press releases",
     "category": "monetary_policy_us",
-    "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-    "date": "2026-11-25T20:00:00+00:00",
-    "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans"
-  },
-  {
-    "source": "Federal Reserve — All press releases",
-    "category": "monetary_policy_us",
     "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
     "date": "2026-11-25T20:00:00+00:00",
     "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions"
+  },
+  {
+    "source": "Federal Reserve — All press releases",
+    "category": "monetary_policy_us",
+    "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+    "date": "2026-11-25T20:00:00+00:00",
+    "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans"
   },
   {
     "source": "ECB — Press releases",
@@ -790,13 +798,5 @@
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
     "date": "2026-10-09T14:00:00+00:00",
     "summary": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families"
-  },
-  {
-    "source": "Bank of England — News",
-    "category": "monetary_policy_uk",
-    "title": "CMORG holds sector-wide cloud outage simulation exercise",
-    "link": "https://www.bankofengland.co.uk/news/2026/october/cmorg-holds-sector-wide-cloud-outage-simulation-exercise",
-    "date": "2026-10-09T09:00:00+00:00",
-    "summary": "The Cross-Market Operational Resilience Group (CMORG) yesterday (8 October 2026) completed its biennial simulation exercise, known as SIMEX26, focused this year on a global cloud services disruption."
   }
 ]
