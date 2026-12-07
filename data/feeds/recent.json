@@ -1,5 +1,21 @@
 [
   {
+    "source": "EIA — Today in Energy",
+    "category": "energy",
+    "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+    "date": "2026-12-07T14:00:00+00:00",
+    "summary": "The Pacific Northwest (PNW) is home to one of the West Coast's most important refining centers, supplying Washington and Oregon as well as other West Coast states with transportation fuels such as gasoline, distillate fuel oil, and jet fuel. The PNW's five refineries are all located along Washington's Puget Sound. Combined, their atmospheric distillation capacity totals around 650,000 barrels per…"
+  },
+  {
+    "source": "Bank of England — News",
+    "category": "monetary_policy_uk",
+    "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+    "link": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+    "date": "2026-12-07T08:30:00+00:00",
+    "summary": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation"
+  },
+  {
     "source": "Federal Reserve — All press releases",
     "category": "monetary_policy_us",
     "title": "Federal Reserve Board announces approval of application by First Bancorp",
@@ -782,21 +798,5 @@
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
     "date": "2026-10-13T18:00:00+00:00",
     "summary": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026"
-  },
-  {
-    "source": "Bank of England — News",
-    "category": "monetary_policy_uk",
-    "title": "Minutes of the Money Market Committee meeting – September 2026",
-    "link": "https://www.bankofengland.co.uk/minutes/2026/september/money-markets-committee-minutes-september-2026",
-    "date": "2026-10-13T15:04:27+00:00",
-    "summary": "The Money Markets Committee is a forum for market participants and authorities to discuss the UK unsecured deposits and funding market and securities lending and repo markets."
-  },
-  {
-    "source": "Federal Reserve — All press releases",
-    "category": "monetary_policy_us",
-    "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
-    "date": "2026-10-09T14:00:00+00:00",
-    "summary": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families"
   }
 ]
