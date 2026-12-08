@@ -2,6 +2,30 @@
   {
     "source": "EIA — Today in Energy",
     "category": "energy",
+    "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
+    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+    "date": "2026-12-08T14:00:00+00:00",
+    "summary": "Arizona is one of the fastest-growing states in the country by population, leading to growing demand for transportation fuel. It is also the only state in PADD 5 without any operating petroleum refineries, receiving refined products via pipeline from Southern California, New Mexico, and Texas."
+  },
+  {
+    "source": "BEA — News releases",
+    "category": "data_release_us",
+    "title": "U.S. International Trade in Goods and Services, October 2026",
+    "link": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+    "date": "2026-12-08T13:30:00+00:00",
+    "summary": "The U.S. goods and services trade deficit increased in October 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit increased from $104.5 billion in September (revised) to $120.3 billion in October, as imports increased more than exports. The goods deficit increased $14.6 billion in October to $150.3 billion. The services surplus decreased $1.2 billion in…"
+  },
+  {
+    "source": "ECB — Press releases",
+    "category": "monetary_policy_eu",
+    "title": "Philip R. Lane: Interview with Le Monde",
+    "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+    "date": "2026-12-08T07:30:00+00:00",
+    "summary": ""
+  },
+  {
+    "source": "EIA — Today in Energy",
+    "category": "energy",
     "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
     "link": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
     "date": "2026-12-07T14:00:00+00:00",
@@ -254,14 +278,6 @@
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
     "date": "2026-11-25T20:00:00+00:00",
     "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans"
-  },
-  {
-    "source": "ECB — Press releases",
-    "category": "monetary_policy_eu",
-    "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-    "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-    "date": "2026-11-25T17:30:00+00:00",
-    "summary": ""
   },
   {
     "source": "EIA — Today in Energy",
@@ -648,14 +664,6 @@
     "summary": "The second meeting of the RTGS CHAPS Industry Forum"
   },
   {
-    "source": "BEA — News releases",
-    "category": "data_release_us",
-    "title": "U.S. International Trade in Goods and Services, September 2026",
-    "link": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-september-2026",
-    "date": "2026-11-04T13:30:00+00:00",
-    "summary": "The U.S. goods and services trade deficit decreased in September 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit decreased from $105.7 billion in August (revised) to $105.0 billion in September, as exports increased more than imports. The goods deficit decreased $0.7 billion in September to $135.9 billion. The services surplus decreased less than $0.…"
-  },
-  {
     "source": "EIA — Today in Energy",
     "category": "energy",
     "title": "Global refinery inputs fell sharply in the second quarter of 2026 before modest recovery",
@@ -786,14 +794,6 @@
   {
     "source": "Federal Reserve — All press releases",
     "category": "monetary_policy_us",
-    "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
-    "date": "2026-10-13T18:00:00+00:00",
-    "summary": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026"
-  },
-  {
-    "source": "Federal Reserve — Monetary policy",
-    "category": "fomc",
     "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
     "date": "2026-10-13T18:00:00+00:00",
