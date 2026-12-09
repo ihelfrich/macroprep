@@ -1,9 +1,65 @@
 [
   {
+    "source": "Federal Reserve — All press releases",
+    "category": "monetary_policy_us",
+    "title": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "date": "2026-12-09T19:00:00+00:00",
+    "summary": "Federal Reserve issues FOMC statement"
+  },
+  {
+    "source": "Federal Reserve — All press releases",
+    "category": "monetary_policy_us",
+    "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+    "date": "2026-12-09T19:00:00+00:00",
+    "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting"
+  },
+  {
+    "source": "Federal Reserve — Monetary policy",
+    "category": "fomc",
+    "title": "Federal Reserve issues FOMC statement",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "date": "2026-12-09T19:00:00+00:00",
+    "summary": "Federal Reserve issues FOMC statement"
+  },
+  {
+    "source": "Federal Reserve — Monetary policy",
+    "category": "fomc",
+    "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+    "date": "2026-12-09T19:00:00+00:00",
+    "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting"
+  },
+  {
+    "source": "ECB — Press releases",
+    "category": "monetary_policy_eu",
+    "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+    "date": "2026-12-09T17:30:00+00:00",
+    "summary": ""
+  },
+  {
+    "source": "Bank of England — News",
+    "category": "monetary_policy_uk",
+    "title": "First meeting of the Systemic Resilience Council",
+    "link": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+    "date": "2026-12-09T15:00:00+00:00",
+    "summary": "The Systemic Resilience Council brings together authorities and industry leaders to strengthen the cyber and operational resilience of the UK financial system."
+  },
+  {
+    "source": "EIA — Today in Energy",
+    "category": "energy",
+    "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+    "date": "2026-12-09T14:00:00+00:00",
+    "summary": "Alaska's transportation fuel market is heavily influenced by its vast geography, subarctic climate, and rugged terrain. Jet fuel demand is particularly strong in Alaska because air travel is necessary to connect remote communities. Distillate fuel demand, which includes diesel fuel demand, in Alaska is boosted by oil production and resource extraction, as well as marine transport, which plays a c…"
+  },
+  {
     "source": "EIA — Today in Energy",
     "category": "energy",
     "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
     "date": "2026-12-08T14:00:00+00:00",
     "summary": "Arizona is one of the fastest-growing states in the country by population, leading to growing demand for transportation fuel. It is also the only state in PADD 5 without any operating petroleum refineries, receiving refined products via pipeline from Southern California, New Mexico, and Texas."
   },
@@ -248,14 +304,6 @@
     "summary": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder"
   },
   {
-    "source": "ECB — Press releases",
-    "category": "monetary_policy_eu",
-    "title": "Meeting of 28-29 October 2026",
-    "link": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-    "date": "2026-11-26T12:30:00+00:00",
-    "summary": ""
-  },
-  {
     "source": "Bank of England — News",
     "category": "monetary_policy_uk",
     "title": "Financial Policy Committee Record – November 2026",
@@ -266,18 +314,18 @@
   {
     "source": "Federal Reserve — All press releases",
     "category": "monetary_policy_us",
-    "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-    "date": "2026-11-25T20:00:00+00:00",
-    "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions"
-  },
-  {
-    "source": "Federal Reserve — All press releases",
-    "category": "monetary_policy_us",
     "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
     "date": "2026-11-25T20:00:00+00:00",
     "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans"
+  },
+  {
+    "source": "Federal Reserve — All press releases",
+    "category": "monetary_policy_us",
+    "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+    "date": "2026-11-25T20:00:00+00:00",
+    "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions"
   },
   {
     "source": "EIA — Today in Energy",
@@ -750,53 +798,5 @@
     "link": "https://www.bankofengland.co.uk/minutes/2026/september/securities-lending-committee-meeting-september-2026",
     "date": "2026-10-22T15:35:53+00:00",
     "summary": "The Securities Lending Committee is a forum for market participants and authorities to discuss the UK securities lending market."
-  },
-  {
-    "source": "Federal Reserve — All press releases",
-    "category": "monetary_policy_us",
-    "title": "Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261016a.htm",
-    "date": "2026-10-16T15:00:00+00:00",
-    "summary": "Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank"
-  },
-  {
-    "source": "Bank of England — News",
-    "category": "monetary_policy_uk",
-    "title": "Banknote imagery advisory group minutes – 15 July 2026",
-    "link": "https://www.bankofengland.co.uk/minutes/2026/july/banknote-advisory-minutes-15-july",
-    "date": "2026-10-16T11:00:00+00:00",
-    "summary": "Meeting held 15 July 2026"
-  },
-  {
-    "source": "Bank of England — News",
-    "category": "monetary_policy_uk",
-    "title": "David Roberts CV and questionnaire for the Treasury Select Committee",
-    "link": "https://www.bankofengland.co.uk/news/2026/october/david-roberts-tsc-reappointment",
-    "date": "2026-10-15T09:52:41+00:00",
-    "summary": "Published for the Treasury Select Committee"
-  },
-  {
-    "source": "Bank of England — News",
-    "category": "monetary_policy_uk",
-    "title": "Minutes of the SONIA Stakeholder Advisory Group - 25 September 2026",
-    "link": "https://www.bankofengland.co.uk/minutes/2026/september/sonia-stakeholder-advisory-group-25-september-2026",
-    "date": "2026-10-15T08:27:59+00:00",
-    "summary": "The SONIA Stakeholder Advisory Group supports the Bank’s administration of SONIA by providing advice and technical input to the Bank and the SONIA Oversight Committee"
-  },
-  {
-    "source": "Federal Reserve — Speeches",
-    "category": "speeches",
-    "title": "Bowman, Supervisory Modernization After Silicon Valley Bank",
-    "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261014a.htm",
-    "date": "2026-10-15T02:55:00+00:00",
-    "summary": "Speech At the Bangkok Economic Festival, Reinventing Bretton Woods Committee, Bangkok, Thailand"
-  },
-  {
-    "source": "Federal Reserve — All press releases",
-    "category": "monetary_policy_us",
-    "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
-    "date": "2026-10-13T18:00:00+00:00",
-    "summary": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026"
   }
 ]
