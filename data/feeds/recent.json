@@ -1,5 +1,29 @@
 [
   {
+    "source": "Federal Reserve — Speeches",
+    "category": "speeches",
+    "title": "Cook, Continuous Improvement in Financial Stability Analysis",
+    "link": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+    "date": "2026-12-11T19:15:00+00:00",
+    "summary": "Speech At the New York Association for Business Economics, New York, New York"
+  },
+  {
+    "source": "Federal Reserve — All press releases",
+    "category": "monetary_policy_us",
+    "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+    "date": "2026-12-11T16:00:00+00:00",
+    "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank"
+  },
+  {
+    "source": "Bank of England — News",
+    "category": "monetary_policy_uk",
+    "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
+    "link": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+    "date": "2026-12-11T10:00:00+00:00",
+    "summary": "The Prudential Regulation Authority (PRA) has today finalised new rules designed to support the safe, long-term use of funded reinsurance, by better reflecting its risks on UK life insurers’ balance sheets."
+  },
+  {
     "source": "Federal Reserve — All press releases",
     "category": "monetary_policy_us",
     "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
@@ -330,18 +354,18 @@
   {
     "source": "Federal Reserve — All press releases",
     "category": "monetary_policy_us",
-    "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-    "date": "2026-11-25T20:00:00+00:00",
-    "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans"
-  },
-  {
-    "source": "Federal Reserve — All press releases",
-    "category": "monetary_policy_us",
     "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
     "date": "2026-11-25T20:00:00+00:00",
     "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions"
+  },
+  {
+    "source": "Federal Reserve — All press releases",
+    "category": "monetary_policy_us",
+    "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+    "date": "2026-11-25T20:00:00+00:00",
+    "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans"
   },
   {
     "source": "EIA — Today in Energy",
@@ -774,29 +798,5 @@
     "link": "https://www.bankofengland.co.uk/news/2026/october/bank-of-england-sets-out-approach-to-tokenised-collateral-in-central-clearing",
     "date": "2026-10-29T10:00:00+00:00",
     "summary": "The Bank of England has today launched a consultation supporting central counterparties (CCPs) acceptance of tokenised forms of eligible collateral."
-  },
-  {
-    "source": "Federal Reserve — All press releases",
-    "category": "monetary_policy_us",
-    "title": "Federal Reserve issues FOMC statement",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-    "date": "2026-10-28T18:00:00+00:00",
-    "summary": "Federal Reserve issues FOMC statement"
-  },
-  {
-    "source": "Federal Reserve — Monetary policy",
-    "category": "fomc",
-    "title": "Federal Reserve issues FOMC statement",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-    "date": "2026-10-28T18:00:00+00:00",
-    "summary": "Federal Reserve issues FOMC statement"
-  },
-  {
-    "source": "Bank of England — News",
-    "category": "monetary_policy_uk",
-    "title": "Remit for the Monetary Policy Committee - October 2026",
-    "link": "https://www.bankofengland.co.uk/letter/2026/mpc-remit-2026",
-    "date": "2026-10-28T14:16:49+00:00",
-    "summary": "Letter from the Chancellor to the Governor"
   }
 ]
