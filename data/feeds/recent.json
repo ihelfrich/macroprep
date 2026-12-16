@@ -1,5 +1,13 @@
 [
   {
+    "source": "Federal Reserve — Speeches",
+    "category": "speeches",
+    "title": "Bowman, Introductory Remarks",
+    "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
+    "date": "2026-12-15T12:00:00+00:00",
+    "summary": "Speech At the Financial Stability Board Virtual Outreach Event on the Consultation Report for Regulatory and Supervisory Modernisation (via pre-recorded video)"
+  },
+  {
     "source": "ECB — Press releases",
     "category": "monetary_policy_eu",
     "title": "ECB selects design for new euro banknotes",
@@ -790,13 +798,5 @@
     "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-september-2026",
     "date": "2026-10-29T12:30:00+00:00",
     "summary": "Personal income increased $54.5 billion (0.2 percent at a monthly rate) in September, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)&ndash;personal income less personal current taxes&ndash;increased $52.7 billion (0.2 percent), and personal consumption expenditures (PCE) increased $113.1 billion (0.5 percent). Personal outlays…"
-  },
-  {
-    "source": "Bank of England — News",
-    "category": "monetary_policy_uk",
-    "title": "Bank of England sets out approach to tokenised collateral in central clearing",
-    "link": "https://www.bankofengland.co.uk/news/2026/october/bank-of-england-sets-out-approach-to-tokenised-collateral-in-central-clearing",
-    "date": "2026-10-29T10:00:00+00:00",
-    "summary": "The Bank of England has today launched a consultation supporting central counterparties (CCPs) acceptance of tokenised forms of eligible collateral."
   }
 ]
