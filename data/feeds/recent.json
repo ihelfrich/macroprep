@@ -1,5 +1,29 @@
 [
   {
+    "source": "Bank of England — News",
+    "category": "monetary_policy_uk",
+    "title": "Index-linked Treasury Stock",
+    "link": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
+    "date": "2026-12-16T14:30:00+00:00",
+    "summary": "Index-linked treasury stocks are gilts issued by the UK Government. They pay out twice a year, with the amount indexed to the Retail Prices Index."
+  },
+  {
+    "source": "Federal Reserve — Speeches",
+    "category": "speeches",
+    "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+    "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+    "date": "2026-12-16T14:00:00+00:00",
+    "summary": "Speech At \"Balancing Innovation with Ideals and Integrity: Evolution and Revolution with Lessons from Legacies\" Yale CEO Summit hosted by the Chief Executive Leadership Institute, Yale School of Management, New York, New York"
+  },
+  {
+    "source": "Bank of England — News",
+    "category": "monetary_policy_uk",
+    "title": "Announcement of the publication of the Governor's interview transcript",
+    "link": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
+    "date": "2026-12-16T10:00:00+00:00",
+    "summary": "Statement from the Bank of England"
+  },
+  {
     "source": "Federal Reserve — Speeches",
     "category": "speeches",
     "title": "Bowman, Introductory Remarks",
@@ -774,29 +798,5 @@
     "link": "https://www.bankofengland.co.uk/news/2026/november/regulators-explore-credit-union-reforms-to-support-growth-innovation-and-better-outcomes-for-members",
     "date": "2026-11-03T10:00:00+00:00",
     "summary": "Credit unions could benefit from several ideas put forward today by the Prudential Regulation Authority and Financial Conduct Authority aimed at helping the sector grow, innovate and meet the changing needs of their members."
-  },
-  {
-    "source": "Federal Reserve — All press releases",
-    "category": "monetary_policy_us",
-    "title": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",
-    "date": "2026-10-29T20:30:00+00:00",
-    "summary": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia"
-  },
-  {
-    "source": "Bank of England — News",
-    "category": "monetary_policy_uk",
-    "title": "Minutes of the Meeting of the Court of Directors held on 17 September 2026",
-    "link": "https://www.bankofengland.co.uk/minutes/2026/september/court-minutes-17-september-2026",
-    "date": "2026-10-29T14:00:00+00:00",
-    "summary": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has five executive members from the Bank and up to nine non-executive members."
-  },
-  {
-    "source": "BEA — News releases",
-    "category": "data_release_us",
-    "title": "Personal Income and Outlays, September 2026",
-    "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-september-2026",
-    "date": "2026-10-29T12:30:00+00:00",
-    "summary": "Personal income increased $54.5 billion (0.2 percent at a monthly rate) in September, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)&ndash;personal income less personal current taxes&ndash;increased $52.7 billion (0.2 percent), and personal consumption expenditures (PCE) increased $113.1 billion (0.5 percent). Personal outlays…"
   }
 ]

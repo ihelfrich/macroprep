@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:33:52+00:00",
+  "generated_at": "2026-12-16T17:30:49+00:00",
   "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
   "n_series": 26,
   "series": [
@@ -153,9 +153,9 @@
       "description": "Credit risk premium",
       "file": "BAMLH0A0HYM2.json",
       "status": "ok",
-      "n_observations": 784,
+      "n_observations": 785,
       "start": "2023-12-18",
-      "end": "2026-12-14"
+      "end": "2026-12-15"
     },
     {
       "id": "GDPC1",
@@ -195,9 +195,9 @@
       "description": "Monthly real-economy proxy",
       "file": "INDPRO.json",
       "status": "ok",
-      "n_observations": 310,
+      "n_observations": 311,
       "start": "2001-01-01",
-      "end": "2026-10-01"
+      "end": "2026-11-01"
     },
     {
       "id": "RSAFS",
@@ -209,9 +209,9 @@
       "description": "Consumer spending pulse",
       "file": "RSAFS.json",
       "status": "ok",
-      "n_observations": 310,
+      "n_observations": 311,
       "start": "2001-01-01",
-      "end": "2026-10-01"
+      "end": "2026-11-01"
     },
     {
       "id": "DFF",
