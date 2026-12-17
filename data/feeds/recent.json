@@ -1,5 +1,37 @@
 [
   {
+    "source": "ECB — Press releases",
+    "category": "monetary_policy_eu",
+    "title": "Monetary policy decisions",
+    "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+    "date": "2026-12-17T13:15:00+00:00",
+    "summary": ""
+  },
+  {
+    "source": "Bank of England — News",
+    "category": "monetary_policy_uk",
+    "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+    "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+    "date": "2026-12-17T12:00:00+00:00",
+    "summary": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate."
+  },
+  {
+    "source": "Bank of England — News",
+    "category": "monetary_policy_uk",
+    "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+    "link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+    "date": "2026-12-17T12:00:00+00:00",
+    "summary": "Exchange of letters between the Governor and the Chancellor"
+  },
+  {
+    "source": "Bank of England — News",
+    "category": "monetary_policy_uk",
+    "title": "Monetary Policy Committee dates for 2028",
+    "link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+    "date": "2026-12-17T12:00:00+00:00",
+    "summary": "Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report."
+  },
+  {
     "source": "Bank of England — News",
     "category": "monetary_policy_uk",
     "title": "Index-linked Treasury Stock",
@@ -334,14 +366,6 @@
     "link": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
     "date": "2026-11-30T14:00:00+00:00",
     "summary": "California is the anchor of the transportation fuels market for the West Coast of the United States—also known as Petroleum Administration for Defense District 5 (PADD 5). Our recently released study on West Coast Transportation Fuel Markets examines the market transformations ongoing in PADD 5 and California's large role within the market."
-  },
-  {
-    "source": "ECB — Press releases",
-    "category": "monetary_policy_eu",
-    "title": "Piero Cipollone: Interview with The Asian Banker",
-    "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-    "date": "2026-11-30T10:00:00+00:00",
-    "summary": ""
   },
   {
     "source": "Bank of England — News",
@@ -774,29 +798,5 @@
     "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
     "date": "2026-11-05T12:00:00+00:00",
     "summary": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate."
-  },
-  {
-    "source": "Bank of England — News",
-    "category": "monetary_policy_uk",
-    "title": "Summary of the RTGS CHAPS Industry Forum - 13 October 2026",
-    "link": "https://www.bankofengland.co.uk/minutes/2026/october/rtgs-chaps-industry-forum-13-october-2026",
-    "date": "2026-11-04T14:51:45+00:00",
-    "summary": "The second meeting of the RTGS CHAPS Industry Forum"
-  },
-  {
-    "source": "EIA — Today in Energy",
-    "category": "energy",
-    "title": "Global refinery inputs fell sharply in the second quarter of 2026 before modest recovery",
-    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68404",
-    "date": "2026-11-03T14:00:00+00:00",
-    "summary": "Global crude oil refinery inputs fell by 4.8 million barrels per day (b/d) in the second quarter of 2026 (2Q26), or 6%, following the start of conflict in late February in the Middle East, according to data from Kpler. Throughput then increased by 1.8 million b/d in the third quarter, primarily as refiners in the region adjusted to new trade flows."
-  },
-  {
-    "source": "Bank of England — News",
-    "category": "monetary_policy_uk",
-    "title": "Regulators explore credit union reforms to support growth, innovation and better outcomes for members",
-    "link": "https://www.bankofengland.co.uk/news/2026/november/regulators-explore-credit-union-reforms-to-support-growth-innovation-and-better-outcomes-for-members",
-    "date": "2026-11-03T10:00:00+00:00",
-    "summary": "Credit unions could benefit from several ideas put forward today by the Prudential Regulation Authority and Financial Conduct Authority aimed at helping the sector grow, innovate and meet the changing needs of their members."
   }
 ]
