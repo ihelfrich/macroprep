@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:49:38.731387+00:00",
+  "generated_at": "2026-12-20T12:52:08.592129+00:00",
   "sources": [
     {
       "name": "Federal Reserve — All press releases",
@@ -8,7 +8,7 @@
       "ok": true,
       "item_count": 20,
       "error": null,
-      "fetched_at": "2026-12-19T12:49:29.311531+00:00"
+      "fetched_at": "2026-12-20T12:52:00.786939+00:00"
     },
     {
       "name": "Federal Reserve — Monetary policy",
@@ -17,7 +17,7 @@
       "ok": true,
       "item_count": 15,
       "error": null,
-      "fetched_at": "2026-12-19T12:49:29.874053+00:00"
+      "fetched_at": "2026-12-20T12:52:01.349127+00:00"
     },
     {
       "name": "Federal Reserve — Speeches",
@@ -26,7 +26,7 @@
       "ok": true,
       "item_count": 15,
       "error": null,
-      "fetched_at": "2026-12-19T12:49:30.415588+00:00"
+      "fetched_at": "2026-12-20T12:52:01.880387+00:00"
     },
     {
       "name": "BLS — News releases",
@@ -35,7 +35,7 @@
       "ok": false,
       "item_count": 0,
       "error": "network: HTTP Error 403: Forbidden",
-      "fetched_at": "2026-12-19T12:49:31.032445+00:00"
+      "fetched_at": "2026-12-20T12:52:02.413634+00:00"
     },
     {
       "name": "BEA — News releases",
@@ -44,7 +44,7 @@
       "ok": true,
       "item_count": 51,
       "error": null,
-      "fetched_at": "2026-12-19T12:49:31.711965+00:00"
+      "fetched_at": "2026-12-20T12:52:02.960455+00:00"
     },
     {
       "name": "U.S. Treasury — Press releases",
@@ -53,7 +53,7 @@
       "ok": false,
       "item_count": 0,
       "error": "network: HTTP Error 404: Not Found",
-      "fetched_at": "2026-12-19T12:49:32.462567+00:00"
+      "fetched_at": "2026-12-20T12:52:03.523789+00:00"
     },
     {
       "name": "NY Fed — Press releases",
@@ -62,7 +62,7 @@
       "ok": false,
       "item_count": 0,
       "error": "network: HTTP Error 404: Not Found",
-      "fetched_at": "2026-12-19T12:49:33.268200+00:00"
+      "fetched_at": "2026-12-20T12:52:04.211575+00:00"
     },
     {
       "name": "ECB — Press releases",
@@ -71,7 +71,7 @@
       "ok": true,
       "item_count": 15,
       "error": null,
-      "fetched_at": "2026-12-19T12:49:34.073860+00:00"
+      "fetched_at": "2026-12-20T12:52:04.832380+00:00"
     },
     {
       "name": "Bank of England — News",
@@ -80,7 +80,7 @@
       "ok": true,
       "item_count": 50,
       "error": null,
-      "fetched_at": "2026-12-19T12:49:35.138845+00:00"
+      "fetched_at": "2026-12-20T12:52:05.623771+00:00"
     },
     {
       "name": "IMF — Press releases",
@@ -89,7 +89,7 @@
       "ok": false,
       "item_count": 0,
       "error": "network: HTTP Error 404: Not Found",
-      "fetched_at": "2026-12-19T12:49:36.218044+00:00"
+      "fetched_at": "2026-12-20T12:52:06.367354+00:00"
     },
     {
       "name": "BIS — All press releases",
@@ -98,7 +98,7 @@
       "ok": false,
       "item_count": 0,
       "error": "network: HTTP Error 404: Not Found",
-      "fetched_at": "2026-12-19T12:49:36.895015+00:00"
+      "fetched_at": "2026-12-20T12:52:07.123721+00:00"
     },
     {
       "name": "EIA — Today in Energy",
@@ -107,7 +107,7 @@
       "ok": true,
       "item_count": 20,
       "error": null,
-      "fetched_at": "2026-12-19T12:49:38.074375+00:00"
+      "fetched_at": "2026-12-20T12:52:08.024317+00:00"
     }
   ]
 }
