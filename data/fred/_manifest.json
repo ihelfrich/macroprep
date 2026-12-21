@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:52:00+00:00",
+  "generated_at": "2026-12-21T16:07:01+00:00",
   "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
   "n_series": 26,
   "series": [
@@ -72,10 +72,8 @@
       "group": "labor",
       "description": "Headline U-3",
       "file": "UNRATE.json",
-      "status": "ok",
-      "n_observations": 310,
-      "start": "2001-01-01",
-      "end": "2026-11-01"
+      "status": "error",
+      "error": "giving up on UNRATE: HTTP Error 403: Forbidden"
     },
     {
       "id": "PAYEMS",
@@ -86,10 +84,8 @@
       "group": "labor",
       "description": "Monthly jobs report headline",
       "file": "PAYEMS.json",
-      "status": "ok",
-      "n_observations": 311,
-      "start": "2001-01-01",
-      "end": "2026-11-01"
+      "status": "error",
+      "error": "giving up on PAYEMS: HTTP Error 403: Forbidden"
     },
     {
       "id": "CIVPART",
@@ -124,10 +120,8 @@
       "group": "money",
       "description": "Broad money supply",
       "file": "M2SL.json",
-      "status": "ok",
-      "n_observations": 310,
-      "start": "2001-01-01",
-      "end": "2026-10-01"
+      "status": "error",
+      "error": "giving up on M2SL: HTTP Error 403: Forbidden"
     },
     {
       "id": "BAMLH0A0HYM2",
@@ -138,10 +132,8 @@
       "group": "money",
       "description": "Credit risk premium",
       "file": "BAMLH0A0HYM2.json",
-      "status": "ok",
-      "n_observations": 786,
-      "start": "2023-12-19",
-      "end": "2026-12-17"
+      "status": "error",
+      "error": "giving up on BAMLH0A0HYM2: HTTP Error 403: Forbidden"
     },
     {
       "id": "GDPC1",
@@ -152,10 +144,8 @@
       "group": "gdp",
       "description": "Headline real output",
       "file": "GDPC1.json",
-      "status": "ok",
-      "n_observations": 103,
-      "start": "2001-01-01",
-      "end": "2026-07-01"
+      "status": "error",
+      "error": "giving up on GDPC1: HTTP Error 403: Forbidden"
     },
     {
       "id": "GDP",
@@ -190,10 +180,8 @@
       "group": "gdp",
       "description": "Consumer spending pulse",
       "file": "RSAFS.json",
-      "status": "ok",
-      "n_observations": 311,
-      "start": "2001-01-01",
-      "end": "2026-11-01"
+      "status": "error",
+      "error": "giving up on RSAFS: HTTP Error 403: Forbidden"
     },
     {
       "id": "DFF",
@@ -204,10 +192,8 @@
       "group": "rates",
       "description": "Overnight policy rate",
       "file": "DFF.json",
-      "status": "ok",
-      "n_observations": 9482,
-      "start": "2001-01-01",
-      "end": "2026-12-17"
+      "status": "error",
+      "error": "giving up on DFF: HTTP Error 403: Forbidden"
     },
     {
       "id": "FEDFUNDS",
@@ -218,10 +204,8 @@
       "group": "rates",
       "description": "Monthly average policy rate",
       "file": "FEDFUNDS.json",
-      "status": "ok",
-      "n_observations": 311,
-      "start": "2001-01-01",
-      "end": "2026-11-01"
+      "status": "error",
+      "error": "giving up on FEDFUNDS: HTTP Error 403: Forbidden"
     },
     {
       "id": "DGS10",
@@ -272,10 +256,8 @@
       "group": "rates",
       "description": "Household borrowing cost",
       "file": "MORTGAGE30US.json",
-      "status": "ok",
-      "n_observations": 1355,
-      "start": "2001-01-05",
-      "end": "2026-12-17"
+      "status": "error",
+      "error": "giving up on MORTGAGE30US: HTTP Error 403: Forbidden"
     },
     {
       "id": "DTWEXBGS",
@@ -334,10 +316,8 @@
       "group": "recession",
       "description": "Consumer confidence",
       "file": "UMCSENT.json",
-      "status": "ok",
-      "n_observations": 311,
-      "start": "2001-01-01",
-      "end": "2026-11-01"
+      "status": "error",
+      "error": "giving up on UMCSENT: HTTP Error 403: Forbidden"
     }
   ]
 }
