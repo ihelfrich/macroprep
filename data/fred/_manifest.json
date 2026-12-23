@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:26:23+00:00",
+  "generated_at": "2026-12-23T14:07:32+00:00",
   "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
   "n_series": 26,
   "series": [
@@ -41,9 +41,9 @@
       "description": "Fed's preferred inflation measure",
       "file": "PCEPI.json",
       "status": "ok",
-      "n_observations": 310,
+      "n_observations": 311,
       "start": "2001-01-01",
-      "end": "2026-10-01"
+      "end": "2026-11-01"
     },
     {
       "id": "PCEPILFE",
@@ -55,9 +55,9 @@
       "description": "Core PCE inflation",
       "file": "PCEPILFE.json",
       "status": "ok",
-      "n_observations": 310,
+      "n_observations": 311,
       "start": "2001-01-01",
-      "end": "2026-10-01"
+      "end": "2026-11-01"
     },
     {
       "id": "T5YIE",
@@ -69,9 +69,9 @@
       "description": "Market-implied 5y inflation expectations",
       "file": "T5YIE.json",
       "status": "ok",
-      "n_observations": 5996,
+      "n_observations": 5997,
       "start": "2003-01-02",
-      "end": "2026-12-21"
+      "end": "2026-12-22"
     },
     {
       "id": "UNRATE",
@@ -139,9 +139,9 @@
       "description": "Broad money supply",
       "file": "M2SL.json",
       "status": "ok",
-      "n_observations": 310,
+      "n_observations": 311,
       "start": "2001-01-01",
-      "end": "2026-10-01"
+      "end": "2026-11-01"
     },
     {
       "id": "BAMLH0A0HYM2",
@@ -154,8 +154,8 @@
       "file": "BAMLH0A0HYM2.json",
       "status": "ok",
       "n_observations": 784,
-      "start": "2023-12-22",
-      "end": "2026-12-18"
+      "start": "2023-12-26",
+      "end": "2026-12-21"
     },
     {
       "id": "GDPC1",
@@ -223,9 +223,9 @@
       "description": "Overnight policy rate",
       "file": "DFF.json",
       "status": "ok",
-      "n_observations": 9483,
+      "n_observations": 9486,
       "start": "2001-01-01",
-      "end": "2026-12-18"
+      "end": "2026-12-21"
     },
     {
       "id": "FEDFUNDS",
@@ -251,9 +251,9 @@
       "description": "Benchmark long rate",
       "file": "DGS10.json",
       "status": "ok",
-      "n_observations": 6493,
+      "n_observations": 6494,
       "start": "2001-01-02",
-      "end": "2026-12-18"
+      "end": "2026-12-21"
     },
     {
       "id": "DGS2",
@@ -265,9 +265,9 @@
       "description": "Short-end policy-sensitive yield",
       "file": "DGS2.json",
       "status": "ok",
-      "n_observations": 6493,
+      "n_observations": 6494,
       "start": "2001-01-02",
-      "end": "2026-12-18"
+      "end": "2026-12-21"
     },
     {
       "id": "T10Y2Y",
@@ -279,9 +279,9 @@
       "description": "Term spread / classic recession indicator",
       "file": "T10Y2Y.json",
       "status": "ok",
-      "n_observations": 6494,
+      "n_observations": 6495,
       "start": "2001-01-02",
-      "end": "2026-12-21"
+      "end": "2026-12-22"
     },
     {
       "id": "MORTGAGE30US",

@@ -2,6 +2,30 @@
   {
     "source": "Bank of England — News",
     "category": "monetary_policy_uk",
+    "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+    "link": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
+    "date": "2026-12-23T14:00:00+00:00",
+    "summary": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has five executive members from the Bank and up to nine non-executive members."
+  },
+  {
+    "source": "BEA — News releases",
+    "category": "data_release_us",
+    "title": "Personal Income and Outlays, November 2026",
+    "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+    "date": "2026-12-23T13:30:00+00:00",
+    "summary": "Personal income increased $94.3 billion (0.3 percent at a monthly rate) in November, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)-personal income less personal current taxes-increased $85.6 billion (0.3 percent), and personal consumption expenditures (PCE) increased $89.2 billion (0.4 percent). Personal outlays-the sum of PC…"
+  },
+  {
+    "source": "BEA — News releases",
+    "category": "data_release_us",
+    "title": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+    "link": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+    "date": "2026-12-23T13:30:00+00:00",
+    "summary": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September), according to the third estimate released today by the U.S. Bureau of Economic Analysis (BEA). In the second quarter, real GDP increased 2.2 percent. The contributors to the increase in real GDP in the third quarter were increases in investment, consumer spending…"
+  },
+  {
+    "source": "Bank of England — News",
+    "category": "monetary_policy_uk",
     "title": "Bank of England statement: Persia International Bank Plc",
     "link": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
     "date": "2026-12-22T09:10:00+00:00",
@@ -538,14 +562,6 @@
   {
     "source": "BEA — News releases",
     "category": "data_release_us",
-    "title": "GDP, (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
-    "link": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-    "date": "2026-11-25T13:30:00+00:00",
-    "summary": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September), according to the second estimate released today by the U.S. Bureau of Economic Analysis (BEA). In the second quarter, real GDP increased 2.2 percent. The contributors to the increase in real GDP in the third quarter were increases in investment, consumer spendin…"
-  },
-  {
-    "source": "BEA — News releases",
-    "category": "data_release_us",
     "title": "Personal Income and Outlays, October 2026",
     "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
     "date": "2026-11-25T13:30:00+00:00",
@@ -782,21 +798,5 @@
     "link": "https://www.eia.gov/todayinenergy/detail.php?id=68445",
     "date": "2026-11-13T14:00:00+00:00",
     "summary": "Prolonged drought conditions affecting the Colorado River Basin led to record low hydropower generation this summer in the Southwestern electricity supply region, which includes Arizona, New Mexico, and small parts of Nevada and California. Hydropower generation from April through August 2026 was 19% lower than during the same period last year and 28% lower than the 10-year average, according to…"
-  },
-  {
-    "source": "Bank of England — News",
-    "category": "monetary_policy_uk",
-    "title": "The Bank of England, the Monetary Authority of Singapore, and the Bank of Thailand: Project Meridian FX APAC",
-    "link": "https://www.bankofengland.co.uk/news/2026/november/the-boe-monetary-authority-of-singapore-and-bank-of-thailand-media-release",
-    "date": "2026-11-13T09:00:00+00:00",
-    "summary": "Joint media release"
-  },
-  {
-    "source": "Federal Reserve — All press releases",
-    "category": "monetary_policy_us",
-    "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
-    "date": "2026-11-12T18:30:00+00:00",
-    "summary": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services"
   }
 ]
