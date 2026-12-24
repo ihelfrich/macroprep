@@ -1,5 +1,13 @@
 [
   {
+    "source": "ECB — Press releases",
+    "category": "monetary_policy_eu",
+    "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+    "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+    "date": "2026-12-24T07:00:00+00:00",
+    "summary": ""
+  },
+  {
     "source": "Bank of England — News",
     "category": "monetary_policy_uk",
     "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
@@ -438,14 +446,6 @@
     "link": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
     "date": "2026-12-03T14:00:00+00:00",
     "summary": "U.S. electric power sector generation reached a record high this summer (June–September), in part because record-high temperatures led to increased space cooling demand. Increases in generation from natural gas and renewables met the elevated demand."
-  },
-  {
-    "source": "ECB — Press releases",
-    "category": "monetary_policy_eu",
-    "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
-    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
-    "date": "2026-12-02T17:30:00+00:00",
-    "summary": ""
   },
   {
     "source": "EIA — Today in Energy",
