@@ -1,5 +1,21 @@
 [
   {
+    "source": "EIA — Today in Energy",
+    "category": "energy",
+    "title": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
+    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
+    "date": "2026-12-29T14:00:00+00:00",
+    "summary": "U.S. natural gas pipeline exports to Mexico averaged a record 7.6 billion cubic feet per day (Bcf/d) in the third quarter of 2026, marking the fourth consecutive year that summer exports set a record. Rising natural gas consumption in Mexico, particularly in the electric power sector, and declining domestic production have increased Mexico's reliance on U.S. natural gas."
+  },
+  {
+    "source": "Bank of England — News",
+    "category": "monetary_policy_uk",
+    "title": "Minutes of the Standards Advisory Panel - November 2026",
+    "link": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+    "date": "2026-12-29T09:52:26+00:00",
+    "summary": "The latest meeting of the Standards Advisory Panel (SAP)"
+  },
+  {
     "source": "ECB — Press releases",
     "category": "monetary_policy_eu",
     "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
@@ -782,21 +798,5 @@
     "link": "https://www.federalreserve.gov/newsevents/speech/jefferson20261113a.htm",
     "date": "2026-11-14T00:00:00+00:00",
     "summary": "Speech At the University of California, San Diego Economic Roundtable, San Diego, California"
-  },
-  {
-    "source": "Federal Reserve — All press releases",
-    "category": "monetary_policy_us",
-    "title": "Agencies extend comment period for proposed third-party risk management guidance",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
-    "date": "2026-11-13T21:15:00+00:00",
-    "summary": "Agencies extend comment period for proposed third-party risk management guidance"
-  },
-  {
-    "source": "EIA — Today in Energy",
-    "category": "energy",
-    "title": "Hydropower generation in the Southwest fell to record lows this summer",
-    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68445",
-    "date": "2026-11-13T14:00:00+00:00",
-    "summary": "Prolonged drought conditions affecting the Colorado River Basin led to record low hydropower generation this summer in the Southwestern electricity supply region, which includes Arizona, New Mexico, and small parts of Nevada and California. Hydropower generation from April through August 2026 was 19% lower than during the same period last year and 28% lower than the 10-year average, according to…"
   }
 ]
