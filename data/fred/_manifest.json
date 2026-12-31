@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:34:57+00:00",
+  "generated_at": "2026-12-31T14:46:20+00:00",
   "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
   "n_series": 26,
   "series": [
@@ -69,9 +69,9 @@
       "description": "Market-implied 5y inflation expectations",
       "file": "T5YIE.json",
       "status": "ok",
-      "n_observations": 6001,
+      "n_observations": 6002,
       "start": "2003-01-02",
-      "end": "2026-12-29"
+      "end": "2026-12-30"
     },
     {
       "id": "UNRATE",
@@ -125,9 +125,9 @@
       "description": "Weekly high-frequency labor signal",
       "file": "ICSA.json",
       "status": "ok",
-      "n_observations": 1355,
+      "n_observations": 1356,
       "start": "2001-01-06",
-      "end": "2026-12-19"
+      "end": "2026-12-26"
     },
     {
       "id": "M2SL",
@@ -223,9 +223,9 @@
       "description": "Overnight policy rate",
       "file": "DFF.json",
       "status": "ok",
-      "n_observations": 9493,
+      "n_observations": 9494,
       "start": "2001-01-01",
-      "end": "2026-12-28"
+      "end": "2026-12-29"
     },
     {
       "id": "FEDFUNDS",
@@ -251,9 +251,9 @@
       "description": "Benchmark long rate",
       "file": "DGS10.json",
       "status": "ok",
-      "n_observations": 6498,
+      "n_observations": 6499,
       "start": "2001-01-02",
-      "end": "2026-12-28"
+      "end": "2026-12-29"
     },
     {
       "id": "DGS2",
@@ -265,9 +265,9 @@
       "description": "Short-end policy-sensitive yield",
       "file": "DGS2.json",
       "status": "ok",
-      "n_observations": 6498,
+      "n_observations": 6499,
       "start": "2001-01-02",
-      "end": "2026-12-28"
+      "end": "2026-12-29"
     },
     {
       "id": "T10Y2Y",
@@ -279,9 +279,9 @@
       "description": "Term spread / classic recession indicator",
       "file": "T10Y2Y.json",
       "status": "ok",
-      "n_observations": 6499,
+      "n_observations": 6500,
       "start": "2001-01-02",
-      "end": "2026-12-29"
+      "end": "2026-12-30"
     },
     {
       "id": "MORTGAGE30US",
